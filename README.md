@@ -1,10 +1,12 @@
-# SQL_Resume_Project
-SQL Portfolio Project for 
-Data analyst to showcase in Resume
-<br>
-click on Link : https://youtu.be/sxgAb6FGTBE
-<br>
-👉 Watch Video : <br>
-[![Watch the video](https://img.youtube.com/vi/sxgAb6FGTBE/hqdefault.jpg)](https://www.youtube.com/watch?v=sxgAb6FGTBE&t=1s)
 
 
+
+SQL PROJECTS :
+Bookstore Management System & Sales Analytics - 
+•
+•
+Developed a SQL-based database project to manage 
+books, customers, and orders by implementing basic 
+and advanced queries.Performed data retrieval, 
+aggregation, and analysis such as revenue calculation, 
+customer insights, and inventory tracking.
